@@ -19,10 +19,10 @@ internships: true
 social: true # includes social icons at the bottom of the picture
 ---
 
-I am a second-year CS Ph.D. student at the [University of Virginia (UVA)](https://engineering.virginia.edu/department/computer-science), advised by [Prof. Wenxi Wang](https://wenxiwang.github.io/index.html). I earned my bachelor's degree from [Zhejiang University (ZJU)](https://www.zju.edu.cn/english/), where I was fortunate to work with [Prof. Lingming Zhang](https://lingming.cs.illinois.edu/) and [Prof. Shouling Ji](https://scholar.google.com/citations?user=5HoF_9oAAAAJ&hl=en&oi=ao).
+I am a second-year CS Ph.D. student at the [University of Virginia (UVA)](https://engineering.virginia.edu/department/computer-science), advised by [Prof. Wenxi Wang](https://wenxiwang.github.io/index.html). I earned my bachelor's degree from [Zhejiang University (ZJU)](https://www.zju.edu.cn/english/), where I worked with [Prof. Lingming Zhang](https://lingming.cs.illinois.edu/) and [Prof. Shouling Ji](https://scholar.google.com/citations?user=5HoF_9oAAAAJ&hl=en&oi=ao).
 
 I am a member of the Advanced Honor Class for Engineering Education (ACEE) in [Chu Kochen Honors College](http://ckc.zju.edu.cn/ckcen/main.htm).
 
-My research interests lie in **Software Engineering**, **Software Security**, and **Machine Learning**, with a focus on **Verifiable Code Generation** and **Diffusion Models**.
+My research aims to build **reliable AI agents** by integrating formal methods into their reasoning, generation, and decision-making processes. My current focus is **verifiable code generation**, where agents generate code together with machine-checkable specifications and proofs so that correctness is formally guaranteed rather than empirically tested. My long-term goal is to build self-verifying AI agents whose behavior and outputs can be trusted with formal guarantees.
 
-To date, my work has uncovered more than **150** previously unknown bugs in open-source projects, including [Apache Druid](https://druid.apache.org/) and [Netty](https://netty.io/), as well as **92** bugs in the [Linux Kernel](https://www.kernel.org/).
+Previously, I worked on LLM-assisted static analysis, uncovering more than **150** bugs in open-source projects, including **92** bugs in the [Linux Kernel](https://www.kernel.org/) with **30** CVEs.
